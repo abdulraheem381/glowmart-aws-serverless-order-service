@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GlowMart - Premium Cosmetics for the Modern You">
+    <title>GlowMart | Radiate Confidence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="glass-header">
+        <nav class="container">
+            <div class="logo">
+                <i class="fa-solid fa-sparkles"></i> GlowMart
+            </div>
+            <ul class="nav-links">
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cart-btn">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content container">
+                <h1>Unveil Your Inner <span class="highlight">Glow</span></h1>
+                <p>Discover our exclusive collection of premium cosmetics designed to enhance your natural beauty.</p>
+                <a href="#products" class="cta-button">Shop Collection</a>
+            </div>
+            <div class="hero-visual">
+                <!-- Decorative Circle -->
+                <div class="circle-glow"></div>
+            </div>
+        </section>
+
+        <section id="products" class="products-section container">
+            <div class="section-header">
+                <h2>Trending Essentials</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="product-grid" id="product-grid">
+                <!-- Products will be injected here by JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>GlowMart</h3>
+                <p>Beauty without compromise.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Shipping Info</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 GlowMart Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal Overlay -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="cart-modal" id="cart-modal">
+        <div class="modal-header">
+            <h3>Your Bag</h3>
+            <button id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+                <div id="cart-items-display">
+                    <!-- Selected item details will show here -->
+                </div>
+                <div class="order-summary">
+                    <div class="summary-row">
+                        <span>Total</span>
+                        <span id="cart-total">$0.00</span>
+                    </div>
+                </div>
+                <button type="submit" class="checkout-btn">Complete Purchase</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
