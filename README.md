@@ -4,6 +4,8 @@ A beautiful, static e-commerce application for cosmetics, powered by a robust AW
 
 ## Architecture Overview
 
+![Architecture Diagram](images/architecture.png)
+
 1.  **Frontend (S3 + CloudFront)**: 
     - Static website (`index.html`, `styles.css`, `script.js`) hosted on S3.
     - Displays product catalog and allows users to "Add to Cart".

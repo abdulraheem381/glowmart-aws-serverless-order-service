@@ -117,8 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         try {
             // Placeholder API Gateway URL - USER MUST REPLACE THIS
-            const apiEndpoint = 'https://your-api-gateway-url.com/order'; 
-
+            const apiEndpoint = 'https://your-api-endpoint.com/order';
             console.log('Sending Order:', orderData);
 
             // Simulate API Call (Since URL is placeholder, we catch the likely error or log success if mocked)
